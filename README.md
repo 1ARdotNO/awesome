@@ -1007,7 +1007,7 @@
 - [ZachHandley/AppwriteUtils](https://github.com/ZachHandley/AppwriteUtils) - Migrations code for Appwrite
 - [1ARdotNO/XwikiPS](https://github.com/1ARdotNO/XwikiPS) - Powershell functions to interact with Xwiki's REST API
 - [bolaussen/fastly-autopkg](https://github.com/bolaussen/fastly-autopkg) - This repo contains an example AutoPKG build run by GitHub Actions used by the CPE team at Fastly
-- [TagStudioDev/TagStudio](https://github.com/TagStudioDev/TagStudio) - A User-Focused Photo & File Management System
+- [TagStudioDev/TagStudio](https://github.com/TagStudioDev/TagStudio) - A User-Focused Photo & File Organization System
 - [AndBu/YAIFM](https://github.com/AndBu/YAIFM) - An affordable drop-in motor and control system for automating IKEA Fridans blinds.
 - [hocus-dev/hocus](https://github.com/hocus-dev/hocus) - 🪄 Spin up ready-to-code, disposable dev environments on your own servers. Self-hosted alternative to Gitpod and Github Codespaces.
 - [Set-OutlookSignatures/Set-OutlookSignatures](https://github.com/Set-OutlookSignatures/Set-OutlookSignatures) - Data-Sovereign Email Signatures and Out-of-Office Replies. Your branding across every Outlook platform, with zero external data exposure.
