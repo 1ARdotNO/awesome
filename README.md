@@ -986,7 +986,7 @@
 - [google/security-research](https://github.com/google/security-research) - This project hosts security advisories and their accompanying proof-of-concepts related to research conducted at Google which impact non-Google owned code.
 - [JeffResc/actions-runner-scaleset-proxmox](https://github.com/JeffResc/actions-runner-scaleset-proxmox) - Ephemeral, single-use GitHub Actions self-hosted runners backed by Proxmox VMs.
 - [odysseus-dev/odysseus](https://github.com/odysseus-dev/odysseus) - Self-hosted AI workspace.
-- [sandhani01/Hand-writing-generator](https://github.com/sandhani01/Hand-writing-generator) - 
+- [sandhani01/Font-Mimic](https://github.com/sandhani01/Font-Mimic) - 
 - [PetePeter/helm](https://github.com/PetePeter/helm) - 
 - [root-fr/jmap-webmail](https://github.com/root-fr/jmap-webmail) - Modern JMAP webmail client built for Stalwart Mail Server. Privacy-focused, responsive, with real-time updates.
 - [pcvelz/superpowers](https://github.com/pcvelz/superpowers) - An agentic skills framework & software development methodology that works - Claude Code task management support
