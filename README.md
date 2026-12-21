@@ -716,7 +716,7 @@
 
 ## home-assistant 
 
-- [toreamun/amshan-homeassistant](https://github.com/toreamun/amshan-homeassistant) - Home Assistant integrasjon for strømmålere (AMS/HAN/P1). Integrasjonen støter både streaming (serieport/TCP-IP) og MQTT (Tibber Pulse, energyintelligence.se etc)
+- [toreamun/amshan-homeassistant](https://github.com/toreamun/amshan-homeassistant) - Home Assistant integrasjon for strømmålere (AMS/HAN/P1). Integrasjonen støtter både streaming (serieport/TCP-IP) og MQTT (Tibber Pulse, energyintelligence.se etc)
 - [sindrebroch/ha-elvia](https://github.com/sindrebroch/ha-elvia) - Custom components for HomeAssistant to fetch grid-rent
 - [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) - NVR with realtime local object detection for IP cameras
 
