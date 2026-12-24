@@ -62,6 +62,7 @@
 - [education](#education)
 - [es6](#es6)
 - [eslint](#eslint)
+- [esp32](#esp32)
 - [fastapi](#fastapi)
 - [firebase](#firebase)
 - [flutter](#flutter)
@@ -539,6 +540,10 @@
 
 - [airbnb/javascript](https://github.com/airbnb/javascript) - JavaScript Style Guide
 
+## esp32 
+
+- [toreamun/amshan-homeassistant](https://github.com/toreamun/amshan-homeassistant) - Home Assistant integration for smart electricity meters (AMS HAN and P1) in Norway, Sweden and beyond. Live power, current and voltage, and energy for the energy dashboard, from a serial port, the net
+
 ## fastapi 
 
 - [serge-chat/serge](https://github.com/serge-chat/serge) - A web interface for chatting with Alpaca through llama.cpp. Fully dockerized, with an easy to use API.
@@ -716,7 +721,7 @@
 
 ## home-assistant 
 
-- [toreamun/amshan-homeassistant](https://github.com/toreamun/amshan-homeassistant) - Home Assistant integrasjon for strømmålere (AMS/HAN/P1). Integrasjonen støtter både streaming (serieport/TCP-IP) og MQTT (Tibber Pulse, energyintelligence.se etc)
+- [toreamun/amshan-homeassistant](https://github.com/toreamun/amshan-homeassistant) - Home Assistant integration for smart electricity meters (AMS HAN and P1) in Norway, Sweden and beyond. Live power, current and voltage, and energy for the energy dashboard, from a serial port, the net
 - [sindrebroch/ha-elvia](https://github.com/sindrebroch/ha-elvia) - Custom components for HomeAssistant to fetch grid-rent
 - [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) - NVR with realtime local object detection for IP cameras
 
