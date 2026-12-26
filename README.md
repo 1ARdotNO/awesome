@@ -509,7 +509,6 @@
 - [claabs/epicgames-freegames-node](https://github.com/claabs/epicgames-freegames-node) - Automatically login and find available free games the Epic Games Store. Sends you a prepopulated checkout link so you can complete the checkout after logging in. Supports multiple accounts, login sess
 - [appwrite/appwrite](https://github.com/appwrite/appwrite) - The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more
 - [sickcodes/Docker-OSX](https://github.com/sickcodes/Docker-OSX) - Run macOS VM in a Docker! Run near native OSX-KVM in Docker! X11 Forwarding! CI/CD for OS X Security Research! Docker mac Containers.
-- [authelia/authelia](https://github.com/authelia/authelia) - The Single Sign-On Multi-Factor portal for web apps. OpenID Certified™ and Post-Quantum Cryptography Ready.
 
 ## documentation 
 
@@ -986,6 +985,7 @@
 
 ## others 
 
+- [dlvkz/u1-scan-studio](https://github.com/dlvkz/u1-scan-studio) - 3D scanning with the Snapmaker U1's built-in camera and a printed turntable
 - [FileSherlock/k15](https://github.com/FileSherlock/k15) - A folder of static files as a bootable x86-64 HTTPS server of a few KB. Serves https://15kb.org/
 - [OSShield/fallbck](https://github.com/OSShield/fallbck) - Backup filesystems, databases, kubernetes and more
 - [google/security-research](https://github.com/google/security-research) - This project hosts security advisories and their accompanying proof-of-concepts related to research conducted at Google which impact non-Google owned code.
