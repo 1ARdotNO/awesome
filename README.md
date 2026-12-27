@@ -541,7 +541,7 @@
 
 ## esp32 
 
-- [toreamun/amshan-homeassistant](https://github.com/toreamun/amshan-homeassistant) - Home Assistant integration for smart electricity meters (AMS HAN and P1) in Norway, Sweden and beyond. Live power, current and voltage, and energy for the energy dashboard, from a serial port, the net
+- [toreamun/amshan-homeassistant](https://github.com/toreamun/amshan-homeassistant) - Home Assistant integration for smart electricity meters (AMS HAN and P1) in 🇳🇴 Norway, 🇸🇪 Sweden, 🇩🇰 Denmark and beyond. Live power, current and voltage, and energy for the energy dashboard, from a se
 
 ## fastapi 
 
@@ -720,7 +720,7 @@
 
 ## home-assistant 
 
-- [toreamun/amshan-homeassistant](https://github.com/toreamun/amshan-homeassistant) - Home Assistant integration for smart electricity meters (AMS HAN and P1) in Norway, Sweden and beyond. Live power, current and voltage, and energy for the energy dashboard, from a serial port, the net
+- [toreamun/amshan-homeassistant](https://github.com/toreamun/amshan-homeassistant) - Home Assistant integration for smart electricity meters (AMS HAN and P1) in 🇳🇴 Norway, 🇸🇪 Sweden, 🇩🇰 Denmark and beyond. Live power, current and voltage, and energy for the energy dashboard, from a se
 - [sindrebroch/ha-elvia](https://github.com/sindrebroch/ha-elvia) - Custom components for HomeAssistant to fetch grid-rent
 - [blakeblackshear/frigate](https://github.com/blakeblackshear/frigate) - NVR with realtime local object detection for IP cameras
 
